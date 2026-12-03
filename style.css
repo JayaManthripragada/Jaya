@@ -216,3 +216,61 @@ code { padding: 2px 5px; background: var(--soft); border-radius: 2px; font: .73e
 /* Projects now share the Activities page with mentoring and seminars. */
 .activity-projects .project-entry:first-of-type { border-top: 0; padding-top: 0; }
 .activity-projects .project-entry:last-child { padding-bottom: 0; }
+
+/* Personal page: favourite circuits */
+
+.circuit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 20px 0 30px;
+}
+
+.circuit-card {
+  margin: 0;
+  min-width: 0;
+}
+
+.circuit-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.circuit-card figcaption {
+  margin-top: 10px;
+}
+
+.circuit-card strong {
+  display: block;
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.circuit-card span {
+  display: block;
+  font: 10px/1.8 var(--mono);
+  color: var(--muted);
+}
+
+.circuit-card small {
+  display: block;
+  margin-top: 5px;
+  font: 8px/1.6 var(--mono);
+  color: var(--muted);
+}
+
+.circuit-card small a {
+  color: inherit;
+}
+
+@media (max-width: 600px) {
+  .circuit-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
