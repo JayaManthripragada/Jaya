@@ -331,3 +331,51 @@ code { padding: 2px 5px; background: var(--soft); border-radius: 2px; font: .73e
     font-size: 28px;
   }
 }
+/* Personal page photo layout */
+
+.personal-media-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  align-items: center;
+  gap: 35px;
+  max-width: 750px;
+  margin: 20px 0 30px;
+}
+
+.personal-photo {
+  margin: 0;
+}
+
+.personal-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.personal-photo figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font: 10px/1.7 var(--mono);
+}
+
+/* Smaller racing photograph */
+
+.personal-photo img[src="sim-racing.webp"] {
+  max-width: 240px;
+  margin-inline: auto;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 650px) {
+  .personal-media-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .personal-photo {
+    max-width: 280px;
+  }
+}
