@@ -260,3 +260,29 @@ code { padding: 2px 5px; background: var(--soft); border-radius: 2px; font: .73e
 .circuit-card small a {
   color: inherit;
 }
+
+/* Violin recordings */
+
+.recording-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 18px 0 25px;
+}
+
+.recording p {
+  font-size: 17px;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.recording audio {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: 40px;
+}
+
+:root[data-theme='dark'] .recording audio {
+  color-scheme: dark;
+}
