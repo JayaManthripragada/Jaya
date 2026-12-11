@@ -4,7 +4,8 @@ Website pages:
   index.html       Home
   research.html    Research
   teaching.html    Teaching
-  activities.html Activities, including the former Projects content
+  activities.html  Activities, including the former Projects content
+  personal.html    Personal, including violin and sim-racing.
 
 Upload these files to the root of your Jaya GitHub repository, replacing
 index.html, research.html, teaching.html, style.css, and adding activities.html
